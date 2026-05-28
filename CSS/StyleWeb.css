@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'Melon';
+    src: url('../Fonts/Melon.otf');
+}
+.titulo{
+    font-family:rgb(0, 79, 39) Melon;
+    font-size: 150px;
+}
+
+h1{
+    font-family: Melon;
+    color: #0b5b47;
+}
+
+@font-face{
+    font-family: 'Milky';
+    src: url('../Fonts/Milky.otf')
+}
+
+.cuerpo{
+    font-family: rgb(23, 1, 29) Milky;
+    font-size: 80px;
+}
+
+h2{
+    font-family: Milky;
+    color: #272640;
+}
+
+p{
+    font-family: milky;
+    
+}

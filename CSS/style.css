@@ -1,0 +1,8 @@
+@font-face {
+    font-family:'MyFont' ;
+    src: url('../Fonts/guarantia/Guarantia_PERSONAL_USE_ONLY.otf');
+}
+
+.Fuente{
+    font-family: MyFont;
+}
